@@ -1,0 +1,8 @@
+{
+    "name": "PWA ESP32 BLE", 
+    "short_name": "ESP32 BLE",
+    "description": "Controle de LED via Web Bluetooth", 
+    "start_url": "./index.html", 
+    "display": "standalone", 
+    "theme_color":"#00639B" 
+}

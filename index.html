@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>PWA ESP32</title>
+
+    <link rel="stylesheet" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Controle de LED via Web Bluetooth</h1>
+    <section>
+            <button id="btnConectar">Conectar ESP32</button>
+    </section>
+    <div>
+        <button id="btnLigar">Ligar LED</button>
+        <button id="btnDesligar">Desligar LED</button>
+    </div>
+    <p id="status">Status: Desligado</p>
+
+    <dialog id="meuModal">
+        <p id="modalTexto">Mensagem do sistema...</p>
+        <button id="btnFecharModal">X</button>
+    </dialog>
+
+    <script src="app.js"></script>
+</body>
+</html>
